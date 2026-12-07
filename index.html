@@ -1,0 +1,307 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Merdeka itu Dipertahankan: Roem-Royen dan Bandung Lautan Api</title>
+<meta name="description" content="Dua jalur mempertahankan kemerdekaan Indonesia: diplomasi lewat Pernyataan Roem-Royen (1949) dan revolusi fisik lewat Bandung Lautan Api (1946).">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,800&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#ECEEF1;--ink:#1A2233;--mut:#586175;--red:#D0202F;--ln:rgba(26,34,51,.2)}
+body.dark{--bg:#172033;--ink:#EEF0F4;--mut:#A8B0C0;--red:#FF5A1F;--ln:rgba(238,240,244,.22)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font:400 clamp(17px,1.3vw,19px)/1.75 Newsreader,Georgia,serif;transition:background .8s,color .8s;overflow-x:hidden}
+body:not(.ready){overflow:hidden}
+h1,h2,h3,h4,.btn,time,.big,nav,th,.lb,.st b,.tr{font-family:'Bricolage Grotesque',system-ui,sans-serif}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+@media(pointer:fine){body,a,button{cursor:none}}
+#cu,#cr{position:fixed;top:0;left:0;pointer-events:none;z-index:99;border-radius:50%}
+#cu{width:8px;height:8px;margin:-4px;background:var(--red)}
+#cr{width:38px;height:38px;margin:-19px;border:1.5px solid var(--red);transition:width .3s,height .3s,margin .3s,background .3s}
+#cr.big{width:80px;height:80px;margin:-40px;background:color-mix(in srgb,var(--red) 18%,transparent)}
+@media(pointer:coarse){#cu,#cr{display:none}}
+#bar{position:fixed;top:0;left:0;height:3px;width:100%;background:var(--red);transform-origin:0;transform:scaleX(0);z-index:90}
+#ld{position:fixed;inset:0;z-index:100;background:#1A2233;color:#ECEEF1;display:grid;place-items:center;clip-path:inset(0);transition:clip-path 1s cubic-bezier(.77,0,.18,1)}
+#ld.go{clip-path:inset(0 0 100% 0)}
+#ld b{font:800 clamp(6rem,24vw,18rem)/1 'Bricolage Grotesque',sans-serif;letter-spacing:-.05em}
+#lb{position:absolute;left:0;bottom:0;height:8px;width:0;background:#D0202F}
+nav{position:fixed;top:0;left:0;right:0;display:flex;justify-content:space-between;padding:1.2rem 6vw;z-index:80;mix-blend-mode:difference;color:#fff;font-weight:600;font-size:.95rem}
+nav div{display:flex;gap:1.6rem}nav a{text-decoration:none}
+#fx{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:0;opacity:0;transition:opacity 1s}
+#fx.on{opacity:1}
+.hero{min-height:100vh;display:grid;align-content:center;padding:8rem 6vw 6rem;position:relative;overflow:hidden}
+#net{position:absolute;inset:0;width:100%;height:100%}
+.hero>*:not(#net):not(.sh){position:relative}
+.hero h1{font-weight:800;font-size:clamp(3.2rem,11vw,10rem);line-height:.92;letter-spacing:-.04em}
+.hero .lead{max-width:46ch;margin:2rem 0 2.2rem;color:var(--mut)}
+.sh{position:absolute;right:8vw;top:50%;width:min(34vw,420px);aspect-ratio:1;transform:translate(calc(var(--mx,0)*40px),calc(-50% + var(--my,0)*40px));transition:transform .3s}
+.sh i{position:absolute;inset:0;border:2px solid var(--ink);border-radius:50%;animation:rg 6s ease-out infinite}
+.sh i:nth-child(2){animation-delay:-2s;border-color:var(--red)}
+.sh i:nth-child(3){animation:sq 6s ease-out infinite -4s;border-radius:0}
+.sh u{position:absolute;inset:38%;background:var(--red);border-radius:50%;animation:pl 2.4s ease-in-out infinite}
+.sh s{position:absolute;inset:-8%;border:1px dashed var(--ln);border-radius:50%;animation:sp 12s linear infinite}
+.sh s::before{content:"";position:absolute;top:-6px;left:50%;width:12px;height:12px;border-radius:50%;background:var(--ink)}
+@keyframes rg{0%{transform:scale(.2);opacity:1}100%{transform:scale(1.15);opacity:0}}
+@keyframes sq{0%{transform:scale(.3) rotate(0);opacity:1}100%{transform:scale(1.05) rotate(180deg);opacity:0}}
+@keyframes pl{50%{transform:scale(1.3)}}
+@keyframes sp{to{transform:rotate(360deg)}}
+@media(max-width:800px){.sh{right:-12vw;width:70vw;opacity:.3}nav div{display:none}}
+.btn{display:inline-block;padding:1rem 2rem;background:var(--ink);color:var(--bg);text-decoration:none;font-weight:600;transition:transform .25s,background .3s}
+.btn:hover{background:var(--red);color:#fff}
+.w{display:inline-block;overflow:hidden;vertical-align:top;padding-bottom:.12em}
+.c{display:inline-block;transform:translateY(112%) rotate(8deg);transition:transform .9s cubic-bezier(.2,.8,.2,1) calc(var(--i)*22ms)}
+.in>.w .c,.in .c{transform:none}
+.mq{overflow:hidden;border-block:1px solid var(--ln);padding:1rem 0;white-space:nowrap;position:relative;z-index:1}
+.tr{display:inline-block;will-change:transform;font-weight:800;font-size:clamp(2rem,6vw,5rem);line-height:1;letter-spacing:-.03em}
+.tr span{padding-right:2rem}.tr em{color:var(--red);font-style:normal}
+section{padding:12vh 6vw;position:relative;z-index:1;overflow:hidden}
+.wrap{max-width:1120px;margin:auto;position:relative}
+.lb{display:flex;gap:.7rem;align-items:center;font-weight:600;font-size:.95rem;margin-bottom:1.5rem}
+.lb::before{content:"";width:2.5rem;height:3px;background:var(--red)}
+h2{font-weight:800;font-size:clamp(2.4rem,7vw,6rem);line-height:.95;letter-spacing:-.035em;margin-bottom:2rem;max-width:15ch}
+h3{font-size:clamp(1.5rem,3vw,2.2rem);letter-spacing:-.02em;margin:5rem 0 1.2rem;line-height:1.1}
+p{max-width:64ch;margin-bottom:1.1rem}
+.big{position:absolute;right:-1vw;top:-6vh;font-weight:800;font-size:clamp(8rem,30vw,28rem);line-height:.8;color:transparent;-webkit-text-stroke:2px var(--ln);letter-spacing:-.06em;pointer-events:none;z-index:-1}
+.rv{opacity:0;transform:translateY(40px);filter:blur(6px);transition:opacity .9s,transform .9s,filter .9s}
+.rv.in{opacity:1;transform:none;filter:none}
+.st{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:2rem;margin:3rem 0;border-top:1px solid var(--ln)}
+.st div{padding-top:1.5rem}
+.st b{display:block;font-size:clamp(2.8rem,6vw,5rem);line-height:1;letter-spacing:-.04em;color:var(--red)}
+.st span{color:var(--mut);font-size:.95rem;line-height:1.4;display:block;margin-top:.4rem}
+.cho,.two{display:grid;grid-template-columns:1fr 1fr;gap:1.5rem}
+.cho{margin-top:3rem}.two{gap:2.5rem}
+.cd{display:block;border:1px solid var(--ln);padding:1.6rem;text-decoration:none;background:color-mix(in srgb,var(--bg) 92%,var(--ink));transition:transform .25s,border-color .3s,opacity .9s,filter .9s}
+.cd:hover{border-color:var(--red)}
+.cd h4{font-size:1.35rem;line-height:1.15;margin-bottom:.5rem}
+.cd small{display:block;color:var(--mut);line-height:1.55;font-size:.95rem}
+.cd small b{color:var(--ink);font-weight:600}
+.pp{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:1rem}
+.tl{position:relative;margin-left:.6rem;padding-left:2rem;border-left:2px solid var(--ln)}
+.tl .fl{position:absolute;left:-2px;top:0;width:2px;height:var(--p,0%);background:var(--red)}
+.ti{position:relative;padding-bottom:2.2rem}
+.ti::before{content:"";position:absolute;left:-2.6rem;top:.5rem;width:1rem;height:1rem;border-radius:50%;background:var(--bg);border:2px solid var(--ln);transition:.5s}
+.ti.in::before{background:var(--red);border-color:var(--red);transform:scale(1.25)}
+.ti time{font-weight:800;color:var(--red);font-size:1.15rem}
+.ti h4{font-size:1.25rem;margin:.1rem 0}
+.ti p{margin:0;color:var(--mut)}
+.two h4{font-size:1.3rem;border-bottom:3px solid var(--red);padding-bottom:.4rem;margin-bottom:1rem;display:inline-block}
+.two ol{padding-left:1.2rem}.two li{margin-bottom:.8rem}
+.note{border-left:4px solid var(--red);padding:.4rem 0 .4rem 1.2rem;margin:1.5rem 0;color:var(--mut);max-width:60ch}
+.tb{overflow-x:auto}table{border-collapse:collapse;width:100%;min-width:680px}
+td,th{padding:1rem;border-bottom:1px solid var(--ln);text-align:left;vertical-align:top;font-size:.98rem;line-height:1.5}
+th{font-size:1.15rem}td:first-child{font-weight:600;color:var(--mut);width:15%}
+footer{padding:4rem 6vw;border-top:1px solid var(--ln);color:var(--mut);font-size:.9rem;position:relative;z-index:1}
+@media(max-width:800px){.cho,.two{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.c{transform:none!important}.rv{opacity:1!important;transform:none!important;filter:none!important}}
+</style>
+</head>
+<body>
+<div id="ld"><b id="cn">0</b><i id="lb"></i></div><div id="bar"></div><div id="cu"></div><div id="cr"></div><canvas id="fx"></canvas>
+<nav><a href="#top">Merdeka!</a><div><a href="#awal">Awal</a><a href="#diplomasi">Diplomasi</a><a href="#revolusi">Revolusi fisik</a><a href="#banding">Perbandingan</a></div></nav>
+
+<main id="top">
+<header class="hero">
+<canvas id="net"></canvas>
+<div class="sh" aria-hidden="true"><s></s><i></i><i></i><i></i><u></u></div>
+<p class="lb">17 Agustus 1945 sampai 27 Desember 1949</p>
+<h1 class="hs">Merdeka itu<br>dipertahankan.</h1>
+<p class="lead">Proklamasi hanyalah awal. Selama empat tahun lebih, Indonesia mempertahankan kemerdekaannya lewat dua jalur: meja perundingan dan medan pertempuran.</p>
+<div><a class="btn" href="#awal" data-m>Mulai membaca</a></div>
+</header>
+
+<div class="mq"><div class="tr"><span>Diplomasi <em>✦</em> Revolusi fisik <em>✦</em> Roem-Royen <em>✦</em> Bandung Lautan Api <em>✦</em></span></div></div>
+
+<section id="awal"><div class="wrap">
+<p class="lb">Latar belakang</p>
+<h2 class="sp">Proklamasi bukan garis akhir.</h2>
+<p class="rv">Pada 17 Agustus 1945 Soekarno dan Hatta membacakan Proklamasi Kemerdekaan Indonesia. Namun menyatakan merdeka tidak sama dengan diakui merdeka. Tidak lama setelah Jepang menyerah, Belanda kembali dengan membonceng pasukan Sekutu lewat NICA (Netherlands Indies Civil Administration), dengan tujuan menegakkan lagi kekuasaan kolonialnya.</p>
+<p class="rv">Bangsa Indonesia menjawab dengan dua cara sekaligus: bertempur di lapangan dan berunding di meja diplomasi. Dua jalur ini sering terlihat bertentangan, padahal saling menopang. Perlawanan membuat Belanda tidak bisa mengklaim Indonesia sudah tenang. Diplomasi mengubah perlawanan itu menjadi pengakuan resmi dari dunia.</p>
+<div class="st">
+<div><b data-n="52">0</b><span>bulan dari proklamasi sampai pengakuan kedaulatan</span></div>
+<div><b data-n="6">0</b><span>jam TNI menguasai Yogyakarta pada Serangan Umum 1 Maret 1949</span></div>
+<div><b data-n="11">0</b><span>kilometer radius Bandung yang diminta dikosongkan Sekutu pada 1946</span></div>
+<div><b data-n="200000">0</b><span>warga Bandung mengungsi dalam semalam, menurut perkiraan umum</span></div>
+</div>
+<p class="rv">Halaman ini membahas satu contoh dari tiap jalur. Pilih salah satu untuk melompat ke bagiannya.</p>
+<div class="cho">
+<a class="cd rv" href="#diplomasi" data-m><h4>Jalur diplomasi: Pernyataan Roem-Royen, 1949</h4><small>Cara Indonesia mengembalikan pemerintahannya ke Yogyakarta dan membuka jalan menuju pengakuan kedaulatan.</small></a>
+<a class="cd rv" href="#revolusi" data-m><h4>Jalur revolusi fisik: Bandung Lautan Api, 1946</h4><small>Cara rakyat dan pejuang menolak menyerahkan kota dalam keadaan utuh kepada Sekutu dan Belanda.</small></a>
+</div>
+</div></section>
+
+<section id="diplomasi"><div class="big" data-p="-.12">1949</div><div class="wrap">
+<p class="lb">Jalur diplomasi</p>
+<h2 class="sp">Roem-Royen: berunding setelah dunia ikut menekan.</h2>
+
+<h3>Apa itu Pernyataan Roem-Royen?</h3>
+<p class="rv">Pernyataan Roem-Royen adalah kesepakatan awal antara Republik Indonesia dan Belanda yang diucapkan pada 7 Mei 1949 di Hotel Des Indes, Jakarta. Namanya diambil dari dua ketua delegasi: Mohammad Roem dari pihak Indonesia dan Herman van Roijen dari pihak Belanda. Secara resmi ini disebut pernyataan, bukan perjanjian: masing-masing pihak membacakan pernyataan sepihak yang saling melengkapi.</p>
+<p class="rv">Tujuan utamanya sederhana tetapi penting. Pemerintah RI dikembalikan ke Yogyakarta, perang dihentikan, dan jalan dibuka menuju Konferensi Meja Bundar (KMB) di Den Haag, tempat kedaulatan akan diserahkan.</p>
+
+<h3>Mengapa Belanda akhirnya mau berunding?</h3>
+<p class="rv">Pada 19 Desember 1948 Belanda melancarkan Agresi Militer II dan menduduki Yogyakarta, ibu kota RI saat itu. Soekarno, Hatta, dan sejumlah pemimpin ditangkap lalu diasingkan ke Bangka dan Sumatra. Belanda mengira Republik sudah lumpuh.</p>
+<p class="rv">Perkiraan itu keliru. Pemerintah Darurat Republik Indonesia (PDRI) dibentuk di Sumatra Barat di bawah Sjafruddin Prawiranegara untuk menjaga kesinambungan pemerintahan. TNI bergerilya dan pada 1 Maret 1949 menguasai Yogyakarta selama sekitar enam jam, dengan dukungan Sri Sultan Hamengkubuwono IX. Dunia melihat bahwa Republik masih hidup.</p>
+<p class="rv">Agresi itu juga dikecam internasional. Dewan Keamanan PBB mendesak penghentian permusuhan, dan Amerika Serikat, yang saat itu membantu pemulihan ekonomi Belanda, ikut menekan. Perundingan dipandu UNCI (Komisi PBB untuk Indonesia) dengan perantara Merle Cochran dari Amerika Serikat.</p>
+
+<h3>Kronologi</h3>
+<div class="tl" data-k="d"></div>
+
+<h3>Isi kesepakatan</h3>
+<div class="two rv">
+<div><h4>Pernyataan pihak Indonesia</h4><ol><li>Soekarno dan Hatta menyerukan penghentian perang gerilya.</li><li>Kedua pihak bekerja sama memulihkan perdamaian dan menjaga ketertiban.</li><li>Indonesia ikut KMB di Den Haag untuk mempercepat penyerahan kedaulatan yang penuh dan tanpa syarat.</li></ol></div>
+<div><h4>Pernyataan pihak Belanda</h4><ol><li>Menyetujui pemerintah RI kembali ke Yogyakarta.</li><li>Menghentikan operasi militer dan membebaskan tahanan politik.</li><li>Tidak mendirikan atau mengakui negara-negara baru di wilayah yang dikuasai RI sebelum 19 Desember 1948.</li><li>Menyetujui RI sebagai bagian dari Negara Indonesia Serikat.</li><li>Berusaha menggelar KMB secepatnya.</li></ol></div>
+</div>
+
+<h3>Tokoh yang terlibat</h3>
+<div class="pp" data-k="d"></div>
+
+<h3>Dampak</h3>
+<p class="rv">Soekarno dan Hatta kembali ke Yogyakarta pada 6 Juli 1949, dan PDRI menyerahkan kembali mandatnya pada 13 Juli. Gencatan senjata diberlakukan pada Agustus. KMB berlangsung 23 Agustus sampai 2 November 1949, dan pada 27 Desember 1949 Belanda menyerahkan kedaulatan. Roem-Royen adalah anak tangga yang menghubungkan perlawanan gerilya dengan pengakuan internasional.</p>
+
+<h3>Kontroversi: tidak semua setuju</h3>
+<p class="rv">Sebagian pejuang militer, termasuk Panglima Besar Sudirman, kecewa. Mereka menilai gerilya sedang di atas angin, sehingga menghentikannya terasa seperti memberi napas kepada Belanda. Hatta dan Sri Sultan Hamengkubuwono IX berusaha meyakinkan, dan Sudirman kembali ke Yogyakarta pada 10 Juli 1949.</p>
+<p class="note rv">Pelajaran dari Roem-Royen: diplomasi berhasil bukan karena Indonesia lemah, tetapi karena ada gerilya di lapangan dan dukungan dunia di belakang meja perundingan.</p>
+</div></section>
+
+<div class="mq"><div class="tr" data-r="1"><span>1949 <em>✦</em> Meja perundingan <em>✦</em> 1946 <em>✦</em> Kota yang terbakar <em>✦</em></span></div></div>
+
+<section id="revolusi"><div class="big" data-p="-.12">1946</div><div class="wrap">
+<p class="lb">Jalur revolusi fisik</p>
+<h2 class="sp">Bandung Lautan Api: kota dibakar agar tak jatuh utuh.</h2>
+
+<h3>Apa itu Bandung Lautan Api?</h3>
+<p class="rv">Bandung Lautan Api adalah peristiwa pengosongan dan pembakaran Bandung bagian selatan oleh rakyat dan pejuang pada 23 sampai 24 Maret 1946. Kota sengaja dibumihanguskan agar tidak dapat dimanfaatkan Sekutu dan Belanda. Ini bukan tindakan putus asa, melainkan strategi: lebih baik kehilangan bangunan daripada menyerahkan kota dalam keadaan utuh.</p>
+
+<h3>Mengapa Bandung?</h3>
+<p class="rv">Sekutu (pasukan Inggris) tiba di Bandung pada Oktober 1945 dengan tugas melucuti tentara Jepang dan mengurus tawanan. Tetapi NICA ikut masuk dan Belanda mulai memperkuat posisi. Bentrokan pecah, dan kota terbelah oleh jalur rel: utara dikuasai Sekutu, selatan dipegang pihak Indonesia.</p>
+<p class="rv">Pada 21 November 1945 Sekutu mengultimatum agar Bandung utara dikosongkan. Pada 23 Maret 1946 datang ultimatum kedua: Tentara Republik Indonesia (TRI) diminta meninggalkan Bandung dan mengosongkannya sejauh sekitar 11 kilometer dari pusat kota. Arahan dari pusat tidak seragam, ada yang menyarankan mematuhi dan ada yang meminta bertahan.</p>
+
+<h3>Kronologi</h3>
+<div class="tl" data-k="r"></div>
+
+<h3>Keputusan di malam 23 Maret</h3>
+<p class="rv">Dalam musyawarah Majelis Persatuan Perjuangan Priangan (MPPP), para pimpinan pejuang memutuskan: Bandung selatan ditinggalkan, tetapi tidak boleh jatuh dalam keadaan utuh. Rumah, gedung, dan fasilitas yang bisa dipakai musuh dibakar. Warga dari berbagai penjuru kota ikut mengungsi ke selatan dengan berjalan kaki, membawa seadanya, sementara langit malam memerah.</p>
+
+<h3>Ledakan di Dayeuhkolot</h3>
+<p class="rv">Pada 24 Maret 1946, dua pemuda, Muhammad Toha dan Ramdan, menyusup ke gudang mesiu Sekutu di Dayeuhkolot dan meledakkannya. Keduanya gugur. Kisah detailnya berbeda antar sumber, tetapi peristiwa ini dikenang sebagai simbol keberanian pemuda Bandung.</p>
+
+<h3>Tokoh dan pihak yang terlibat</h3>
+<div class="pp" data-k="r"></div>
+
+<h3>Dampak</h3>
+<p class="rv">Ketika pasukan Sekutu dan Belanda masuk, kota yang mereka kuasai sudah kosong dan rusak. Pasukan dan rakyat selamat, lalu melanjutkan perlawanan dari Bandung selatan dengan taktik gerilya. Peristiwa ini juga menjadi sumber inspirasi lagu perjuangan "Halo-Halo Bandung" yang sering dikaitkan dengan semangat kota itu.</p>
+
+<h3>Makna dan harganya</h3>
+<p class="rv">Bandung Lautan Api menunjukkan tekad bahwa kemerdekaan lebih berharga daripada harta benda. Tetapi harganya mahal: ribuan bangunan hancur dan banyak warga kehilangan rumah. Itulah sebabnya peristiwa ini dikenang bukan hanya sebagai kobaran api, melainkan sebagai pengorbanan.</p>
+<p class="note rv">Pelajaran dari Bandung: perlawanan fisik tidak selalu soal menang di medan perang, tetapi soal menolak menyerah dan menjaga agar perjuangan terus hidup.</p>
+</div></section>
+
+<section id="banding"><div class="wrap">
+<p class="lb">Perbandingan</p>
+<h2 class="sp">Dua jalur, satu bingkai.</h2>
+<div class="tb rv"><table>
+<tr><th></th><th>Roem-Royen</th><th>Bandung Lautan Api</th></tr>
+<tr><td>Jalur</td><td>Diplomasi</td><td>Revolusi fisik</td></tr>
+<tr><td>Waktu</td><td>Perundingan 14 April sampai pernyataan 7 Mei 1949</td><td>23 sampai 24 Maret 1946</td></tr>
+<tr><td>Tempat</td><td>Hotel Des Indes, Jakarta</td><td>Kota Bandung dan Dayeuhkolot</td></tr>
+<tr><td>Pihak</td><td>Moh. Roem dan H. van Roijen, dimediasi UNCI</td><td>Rakyat, TRI, dan laskar pemuda melawan Sekutu dan Belanda</td></tr>
+<tr><td>Cara</td><td>Perundingan, tekanan PBB dan Amerika Serikat</td><td>Bumi hangus, pengungsian massal, gerilya</td></tr>
+<tr><td>Tujuan</td><td>Mengembalikan RI ke Yogyakarta dan membuka jalan ke KMB</td><td>Menolak menyerahkan Bandung dalam keadaan utuh</td></tr>
+<tr><td>Hasil</td><td>Jalan menuju pengakuan kedaulatan 27 Desember 1949</td><td>Musuh menguasai kota kosong, perlawanan berlanjut dari selatan</td></tr>
+<tr><td>Harga</td><td>Kritik dari pejuang yang menilai gerilya dihentikan terlalu cepat</td><td>Ribuan bangunan hancur, banyak warga kehilangan rumah</td></tr>
+</table></div>
+
+<h3>Dua jalur, satu tujuan</h3>
+<p class="rv">Bandung 1946 menunjukkan bahwa Indonesia tidak akan menyerahkan diri. Roem-Royen 1949 mengubah tekad itu menjadi langkah hukum dan politik menuju pengakuan. Tanpa perlawanan, diplomasi tidak punya daya tawar. Tanpa diplomasi, perlawanan sulit berubah menjadi kedaulatan yang diakui dunia.</p>
+<p class="rv">Kemerdekaan yang kita nikmati hari ini adalah hasil dari keduanya: keberanian membakar kota demi prinsip, dan kesabaran duduk berunding demi masa depan.</p>
+<a class="btn" href="#top" data-m>Kembali ke atas</a>
+</div></section>
+</main>
+<footer>Dibuat untuk tugas sejarah. Tanggal dan angka mengikuti rujukan umum; beberapa rincian berbeda antar sumber, jadi cocokkan dengan buku pelajaran atau arsip sebelum dikumpulkan.</footer>
+
+<script>
+const $=(s,c=document)=>c.querySelector(s),$$=(s,c=document)=>[...c.querySelectorAll(s)],R=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const TL={d:[
+['19 Des 1948','Agresi Militer II','Belanda menyerang dan menduduki Yogyakarta. Para pemimpin RI ditangkap.'],
+['22 Des 1948','PDRI dibentuk','Sjafruddin Prawiranegara memimpin pemerintahan darurat di Sumatra Barat.'],
+['28 Jan 1949','Resolusi PBB','Dewan Keamanan mendesak penghentian permusuhan dan pembebasan para pemimpin RI.'],
+['1 Mar 1949','Serangan Umum','TNI menguasai Yogyakarta sekitar enam jam, membuktikan Republik masih ada.'],
+['14 Apr 1949','Perundingan dimulai','Delegasi RI dan Belanda bertemu di Jakarta, dipandu UNCI.'],
+['7 Mei 1949','Roem-Royen','Pernyataan dibacakan di Hotel Des Indes.'],
+['6 Jul 1949','Kembali ke Yogyakarta','Soekarno dan Hatta kembali memimpin dari ibu kota Republik.'],
+['23 Agu - 2 Nov 1949','KMB di Den Haag','Perundingan tentang bentuk dan penyerahan kedaulatan.'],
+['27 Des 1949','Pengakuan kedaulatan','Belanda menyerahkan kedaulatan kepada Republik Indonesia Serikat.']],
+r:[
+['Okt 1945','Sekutu tiba','Pasukan Inggris masuk Bandung bersama NICA.'],
+['21 Nov 1945','Ultimatum pertama','Sekutu meminta Bandung utara dikosongkan oleh pihak Indonesia.'],
+['Des 1945 - Mar 1946','Kota terbelah','Bentrokan terus terjadi antara utara dan selatan.'],
+['23 Mar 1946','Ultimatum kedua','TRI diminta keluar dari kota. Musyawarah memutuskan bumi hangus.'],
+['Malam 23 Mar','Kota dibakar','Warga mengungsi ke selatan, ratusan ribu orang menurut perkiraan umum.'],
+['24 Mar 1946','Dayeuhkolot','Gudang mesiu Sekutu diledakkan oleh Muhammad Toha dan Ramdan.'],
+['Setelah itu','Gerilya dari selatan','Pejuang melanjutkan perlawanan dari Bandung selatan.']]};
+const PP={d:[
+['Mohammad Roem','Ketua delegasi RI','Diplomat dan tokoh Masyumi yang memimpin perundingan.'],
+['Herman van Roijen','Ketua delegasi Belanda','Diplomat Belanda, lawan runding Roem.'],
+['Merle Cochran','Wakil AS di UNCI','Perantara yang menjembatani kedua pihak.'],
+['Mohammad Hatta','Wakil Presiden','Meyakinkan para pejuang dan kemudian memimpin delegasi ke KMB.'],
+['Sri Sultan HB IX','Raja Yogyakarta','Menjaga Yogyakarta dan mendukung pengembalian pemerintahan RI.'],
+['Sjafruddin Prawiranegara','Ketua PDRI','Memimpin pemerintahan darurat dan menyerahkan mandat kembali.']],
+r:[
+['A.H. Nasution','Komandan Divisi III TRI','Memimpin pasukan yang menghadapi ultimatum Sekutu di Bandung.'],
+['Muhammad Toha','Pemuda pejuang','Dikenang sebagai peledak gudang mesiu di Dayeuhkolot.'],
+['Ramdan','Pemuda pejuang','Ikut dalam aksi peledakan gudang mesiu bersama Muhammad Toha.'],
+['MPPP','Majelis Persatuan Perjuangan Priangan','Forum para pimpinan pejuang yang memutuskan bumi hangus.'],
+['Atje Bastaman','Wartawan','Menulis liputan yang menyebut Bandung sebagai lautan api.'],
+['Rakyat Bandung','Pengungsi','Ratusan ribu warga meninggalkan rumah demi perjuangan.']]};
+$$('.tl').forEach(e=>e.innerHTML='<i class="fl"></i>'+TL[e.dataset.k].map(([a,b,c])=>`<div class="ti"><time>${a}</time><h4>${b}</h4><p>${c}</p></div>`).join(''));
+$$('.pp').forEach(e=>e.innerHTML=PP[e.dataset.k].map(([a,b,c])=>`<div class="cd rv"><h4>${a}</h4><small><b>${b}</b><br>${c}</small></div>`).join(''));
+$$('.sp,.hs').forEach(el=>{let i=0;el.innerHTML=el.innerHTML.split('<br>').map(l=>l.trim().split(' ').map(w=>`<span class="w">${[...w].map(c=>`<span class="c" style="--i:${i++}">${c}</span>`).join('')}</span>`).join(' ')).join('<br>')});
+$$('.tr').forEach(t=>t.innerHTML+=t.innerHTML+t.innerHTML);
+
+function cnt(e){const n=+e.dataset.n,t=performance.now();(function f(now){const p=Math.min((now-t)/1800,1),v=Math.round(n*(1-Math.pow(1-p,4)));e.textContent=n>9999?v.toLocaleString('id-ID'):v;if(p<1)requestAnimationFrame(f)})(t)}
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');if(e.target.dataset.n)cnt(e.target);io.unobserve(e.target)}}),{threshold:.2});
+$$('.sp,.rv,.ti,[data-n]').forEach(e=>io.observe(e));
+
+const fx=$('#fx');
+new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){const d=e.target.id=='revolusi';document.body.classList.toggle('dark',d);fx.classList.toggle('on',d)}}),{rootMargin:'-50% 0px -50% 0px'}).observe($('#revolusi'));
+new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){document.body.classList.remove('dark');fx.classList.remove('on')}}),{rootMargin:'-50% 0px -50% 0px'}).observe($('#diplomasi'));
+new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){document.body.classList.remove('dark');fx.classList.remove('on')}}),{rootMargin:'-50% 0px -50% 0px'}).observe($('#banding'));
+
+const cu=$('#cu'),cr=$('#cr'),hero=$('.hero');let mx=innerWidth/2,my=innerHeight/2,rx=mx,ry=my;
+addEventListener('pointermove',e=>{mx=e.clientX;my=e.clientY;cu.style.transform=`translate(${mx}px,${my}px)`;hero.style.setProperty('--mx',mx/innerWidth-.5);hero.style.setProperty('--my',my/innerHeight-.5)});
+document.addEventListener('pointerover',e=>cr.classList.toggle('big',!!e.target.closest('a,button,.cd')));
+$$('.cd').forEach(c=>{c.addEventListener('pointermove',e=>{const r=c.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;c.style.transform=`perspective(700px) rotateY(${x*10}deg) rotateX(${-y*10}deg)`});c.addEventListener('pointerleave',()=>c.style.transform='')});
+$$('[data-m]').forEach(b=>{b.addEventListener('pointermove',e=>{const r=b.getBoundingClientRect();b.style.transform=`translate(${(e.clientX-r.left-r.width/2)*.25}px,${(e.clientY-r.top-r.height/2)*.35}px)`});b.addEventListener('pointerleave',()=>b.style.transform='')});
+
+const cv=$('#net'),cx=cv.getContext('2d'),fc=fx.getContext('2d');let W,H,FW,FH,pts=[],em=[],sy=scrollY,vel=0;
+function rs(){W=cv.width=cv.offsetWidth;H=cv.height=cv.offsetHeight;FW=fx.width=innerWidth;FH=fx.height=innerHeight;pts=Array.from({length:Math.min(70,W/18|0)},()=>({x:Math.random()*W,y:Math.random()*H,vx:Math.random()-.5,vy:Math.random()-.5}))}
+addEventListener('resize',rs);rs();
+
+function tick(t){
+const ny=scrollY;vel+=((ny-sy)-vel)*.12;sy=ny;
+$('#bar').style.transform=`scaleX(${ny/Math.max(1,document.body.scrollHeight-innerHeight)})`;
+rx+=(mx-rx)*.15;ry+=(my-ry)*.15;cr.style.transform=`translate(${rx}px,${ry}px)`;
+if(!R){
+$$('.tr').forEach(e=>{const w=e.scrollWidth/3,d=e.dataset.r?1:-1;e._x=(e._x||0)+d*(1.2+Math.abs(vel)*.4);if(e._x<=-w)e._x+=w;if(e._x>0)e._x-=w;e.style.transform=`translateX(${e._x}px) skewX(${Math.max(-12,Math.min(12,-vel*.4))}deg)`});
+$$('[data-p]').forEach(e=>{const r=e.parentElement.getBoundingClientRect();e.style.transform=`translateY(${(r.top+r.height/2-innerHeight/2)*e.dataset.p}px)`});}
+$$('.tl').forEach(e=>{const r=e.getBoundingClientRect();e.style.setProperty('--p',Math.max(0,Math.min(100,(innerHeight*.6-r.top)/r.height*100))+'%')});
+if(!R&&ny<H){cx.clearRect(0,0,W,H);const my2=my+ny;
+pts.forEach(p=>{p.x+=p.vx;p.y+=p.vy;if(p.x<0||p.x>W)p.vx*=-1;if(p.y<0||p.y>H)p.vy*=-1;const dx=p.x-mx,dy=p.y-my2,d=Math.hypot(dx,dy);if(d<140){p.x+=dx/d*2;p.y+=dy/d*2}});
+for(let i=0;i<pts.length;i++){const a=pts[i];cx.fillStyle='#D0202F';cx.beginPath();cx.arc(a.x,a.y,2.2,0,7);cx.fill();for(let j=i+1;j<pts.length;j++){const b=pts[j],d=Math.hypot(a.x-b.x,a.y-b.y);if(d<130){cx.strokeStyle=`rgba(26,34,51,${.22*(1-d/130)})`;cx.beginPath();cx.moveTo(a.x,a.y);cx.lineTo(b.x,b.y);cx.stroke()}}}}
+if(!R&&fx.classList.contains('on')){fc.clearRect(0,0,FW,FH);fc.shadowBlur=0;
+const g=fc.createLinearGradient(0,FH,0,FH*.55);g.addColorStop(0,`rgba(255,90,31,${.3+Math.sin(t/180)*.07})`);g.addColorStop(1,'rgba(255,90,31,0)');fc.fillStyle=g;fc.fillRect(0,FH*.55,FW,FH*.45);
+if(em.length<150)em.push({x:Math.random()*FW,y:FH+10,r:Math.random()*2.4+.6,v:Math.random()*1.6+.6,s:Math.random()*6.28,l:1});
+fc.shadowBlur=10;fc.shadowColor='#FF5A1F';
+em.forEach(e=>{e.y-=e.v+Math.abs(vel)*.15;e.x+=Math.sin(e.s+=.03)*.7;e.l-=.003;fc.fillStyle=`rgba(255,${90+e.l*110|0},31,${Math.max(e.l,0)})`;fc.beginPath();fc.arc(e.x,e.y,e.r,0,7);fc.fill()});
+em=em.filter(e=>e.l>0&&e.y>-10)}
+requestAnimationFrame(tick)}
+requestAnimationFrame(tick);
+
+let n=0;const ld=$('#ld'),cn=$('#cn'),lb=$('#lb');
+function go(){ld.classList.add('go');document.body.classList.add('ready');$('.hs').classList.add('in')}
+if(R)go();else{const iv=setInterval(()=>{n=Math.min(100,n+Math.ceil(Math.random()*7));cn.textContent=n;lb.style.width=n+'%';if(n>=100){clearInterval(iv);setTimeout(go,350)}},50)}
+</script>
+</body>
+</html>
